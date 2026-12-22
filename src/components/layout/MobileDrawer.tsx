@@ -65,7 +65,7 @@ export function MobileDrawer({
         }}
         className="text-white hover:text-orange-2 font-head text-[20px] font-semibold py-3 border-b border-night-line transition-colors"
       >
-        Contact Us
+        Support
       </a>
 
       <StoreButtons variant="outline" className="mt-[18px]" />

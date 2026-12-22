@@ -15,7 +15,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
 
 export const BLOG_POSTS: BlogPost[] = [
   {
-    slug: 'best-credit-card-payment-application-in-india-xopay',
+    slug: 'best-credit-card-payment-application-in-india-Orange Pe',
     cat: 'Credit Card Tips',
     icon: 'card',
     gradient: 't3',

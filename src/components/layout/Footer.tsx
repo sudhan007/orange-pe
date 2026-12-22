@@ -137,7 +137,7 @@ export function Footer({ onScrollTo }: FooterProps) {
 
           <div id="contact" className="scroll-mt-[100px]">
             <h4 className="text-white font-head text-[16px] font-bold mb-5">
-              Contact Us
+              Support
             </h4>
             <p className="text-[14.5px] mb-[18px]">
               Need help with a payment or your account? Contact our support team
