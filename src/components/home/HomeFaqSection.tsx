@@ -8,7 +8,7 @@ export function HomeFaqSection() {
     <section className="py-[80px] md:py-[110px]">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-[0.8fr_1.2fr] gap-10 md:gap-[60px] items-start">
         <div className="rv">
-          <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-purple before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+          <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#4A6B02] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#4A6B02]">
             FAQ
           </span>
           <div className="max-w-[700px] mb-0">

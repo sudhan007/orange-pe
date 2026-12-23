@@ -75,7 +75,7 @@ export function AboutPage({ onScrollTo }: AboutPageProps) {
           </div>
 
           <div className="rv">
-            <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-purple before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+            <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#4A6B02] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#4A6B02]">
               Our Mission
             </span>
             <h2 className="text-[clamp(30px,3.6vw,44px)] font-bold mt-3.5 mb-5">

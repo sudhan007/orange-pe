@@ -90,7 +90,7 @@
 }
 
 .grad-text {
-  background: linear-gradient(100deg, #568203 0%, #8DB600 45%, #B5D952 100%);
+  background: linear-gradient(100deg, #D93800 0%, #FF4500 45%, #FF784E 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -106,8 +106,8 @@
 
 .benefits-bg {
   background:
-    radial-gradient(ellipse 45% 55% at 50% 58%, #EDE4FF 0%, rgba(237, 228, 255, 0) 70%),
-    linear-gradient(180deg, #FFFFFF 0%, #F8F5FF 50%, #FFFFFF 100%);
+    radial-gradient(ellipse 45% 55% at 50% 58%, #FFE8DF 0%, rgba(255, 232, 223, 0) 70%),
+    linear-gradient(180deg, #FFFFFF 0%, #FFF7F4 50%, #FFFFFF 100%);
 }
 
 .grid-bg {

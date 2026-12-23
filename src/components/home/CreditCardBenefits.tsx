@@ -1,4 +1,4 @@
-import xopayMark from '../../assets/images/orange-pe-mark.png';
+import orangePeMark from '../../assets/images/orange_pe_logo.png';
 import { CREDIT_CARD_BENEFITS } from '../../data/homeData';
 import { Icon } from '../common/Icon';
 
@@ -7,7 +7,7 @@ export function CreditCardBenefits() {
     <section className="bg-bg-soft py-[80px] md:py-[110px]">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-[0.9fr_1.1fr] gap-10 md:gap-[60px] items-center">
         <div className="rv">
-          <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-purple before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+          <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#4A6B02] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#4A6B02]">
             Credit Card Benefits
           </span>
           <div className="max-w-[700px] mb-0">
@@ -33,9 +33,9 @@ export function CreditCardBenefits() {
               <div className="flex justify-between items-center relative z-[1]">
                 <span className="w-[42px] h-8 rounded-[7px] bg-[linear-gradient(135deg,#FFD889,#E3A93C)] shadow-[inset_0_0_0_1px_rgba(0,0,0,0.12)]" />
                 <img
-                  src={xopayMark}
+                  src={orangePeMark}
                   alt=""
-                  className="w-10 h-auto brightness-110"
+                  className="w-16 h-auto brightness-110"
                 />
               </div>
 
@@ -52,26 +52,26 @@ export function CreditCardBenefits() {
               </div>
             </div>
 
-            <div className="absolute flex items-center gap-2 bg-[linear-gradient(135deg,#FF5722,#D93800)] border border-line rounded-[14px] px-[11px] py-2 sm:px-[14px] sm:py-2.5 text-[12.5px] sm:text-[13.5px] text-ink-2 shadow-card animate-bob whitespace-nowrap right-0 sm:right-2 md:-right-10 -top-3">
+            <div className="absolute flex items-center gap-2 bg-[linear-gradient(135deg,#FF5722,#D93800)] border border-line rounded-[14px] px-[11px] py-2 sm:px-[14px] sm:py-2.5 text-[12.5px] sm:text-[13.5px] text-white shadow-card animate-bob whitespace-nowrap right-0 sm:right-2 md:-right-10 -top-3">
               <Icon
                 name="clock"
-                className="w-[18px] h-[18px] text-purple stroke-[1.8]"
+                className="w-[20px] h-[20px] rounded-full bg-white p-[1px] hue-rotate-[75deg] saturate-125"
               />
               <span>
-                <b className="font-head text-ink">Up to 45 days</b> credit
+                <b className="font-head text-white">Up to 45 days</b> credit
               </span>
             </div>
 
             <div
-              className="absolute flex items-center gap-2 bg-[linear-gradient(135deg,#FF9A3D,#F05A00)] border border-line rounded-[14px] px-[11px] py-2 sm:px-[14px] sm:py-2.5 text-[12.5px] sm:text-[13.5px] text-ink-2 shadow-card animate-bob whitespace-nowrap right-0 sm:right-2.5 bottom-0"
+              className="absolute flex items-center gap-2 bg-[linear-gradient(135deg,#FF9A3D,#F05A00)] border border-line rounded-[14px] px-[11px] py-2 sm:px-[14px] sm:py-2.5 text-[12.5px] sm:text-[13.5px] text-white shadow-card animate-bob whitespace-nowrap right-0 sm:right-2.5 bottom-0"
               style={{ animationDelay: '-2.5s' }}
             >
               <Icon
                 name="star"
-                className="w-[18px] h-[18px] text-orange stroke-[1.8]"
+                className="w-[18px] h-[18px] hue-rotate-[75deg] saturate-125"
               />
               <span>
-                <b className="font-head text-ink">Reward points</b> on payments
+                <b className="font-head text-white">Reward points</b> on payments
               </span>
             </div>
           </div>

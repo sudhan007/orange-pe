@@ -49,7 +49,7 @@ export function ArticlePage({ onScrollTo }: ArticlePageProps) {
           </Link>
 
           <div>
-            <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#FF8A65] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+            <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#8DB600] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#8DB600]">
               {post.cat}
             </span>
           </div>

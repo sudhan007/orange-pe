@@ -30,7 +30,7 @@ export function BlogsPage() {
       <section className="bg-bg-soft py-[80px] md:py-[110px]">
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
           <div className="max-w-[700px] mb-14">
-            <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-purple before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+            <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#4A6B02] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#4A6B02]">
               Latest Articles
             </span>
             <h2 className="text-[clamp(32px,4vw,48px)] font-bold mt-3.5 mb-4">
@@ -57,7 +57,7 @@ export function BlogsPage() {
                     <img
                       src={post.image}
                       alt={post.title}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-contain bg-white"
                     />
                   ) : (
                     <>

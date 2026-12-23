@@ -30,7 +30,7 @@ export function PageHero({
       <div aria-hidden="true" className="grid-bg absolute inset-0" />
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 relative z-[2]">
-        <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#FF8A65] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+        <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#8DB600] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#8DB600]">
           {eyebrow}
         </span>
         <h1 className="text-[clamp(34px,5.4vw,64px)] font-bold mx-auto mt-5 mb-5 max-w-[860px]">

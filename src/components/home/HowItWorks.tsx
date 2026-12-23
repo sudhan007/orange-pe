@@ -35,7 +35,7 @@ export function HowItWorks({ onScrollTo }: HowItWorksProps) {
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 relative z-[2]">
         <div className="max-w-[700px] mb-14 mx-auto text-center rv">
-          <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#FF8A65] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-orange">
+          <span className="inline-flex items-center gap-2 font-bold text-[13px] tracking-[0.12em] uppercase text-[#8DB600] before:content-[''] before:w-[22px] before:h-[3px] before:rounded-[3px] before:bg-[#8DB600]">
             How Orange Pe Works
           </span>
           <h2 className="text-[clamp(32px,4vw,48px)] font-bold mt-3.5 mb-4">
@@ -73,7 +73,9 @@ export function HowItWorks({ onScrollTo }: HowItWorksProps) {
                     {item.step}
                   </span>
                 </div>
-                <h3 className="text-[19px] font-bold mb-2">{item.title}</h3>
+                <h3 className="text-[16px] sm:text-[17px] lg:text-[18px] font-bold mb-2 whitespace-nowrap">
+                  {item.title}
+                </h3>
                 <p className="text-white/[0.62] text-[15px] max-w-[250px] mx-auto">
                   {item.description}
                 </p>

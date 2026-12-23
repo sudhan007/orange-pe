@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import xopayMark from '../../assets/images/orange-pe-mark.png';
+import orangePeMark from '../../assets/images/orange_pe_logo.png';
 import { StoreButtons } from './StoreButtons';
 
 interface DownloadCtaProps {
@@ -30,7 +30,7 @@ export function DownloadCta({ id, title, description }: DownloadCtaProps) {
           </div>
           <div className="hidden md:block justify-self-end relative z-[2] opacity-95">
             <img
-              src={xopayMark}
+              src={orangePeMark}
               alt=""
               className="w-[230px] h-auto drop-shadow-[0_30px_50px_rgba(91,43,240,0.5)]"
             />
