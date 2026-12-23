@@ -12,8 +12,8 @@ import { Header } from './components/layout/Header';
 import { MobileDrawer } from './components/layout/MobileDrawer';
 import { useScrolled } from './hooks/useScrolled';
 import { AboutPage } from './pages/AboutPage';
-// import { ArticlePage } from './pages/ArticlePage';
-// import { BlogsPage } from './pages/BlogsPage';
+import { ArticlePage } from './pages/ArticlePage';
+import { BlogsPage } from './pages/BlogsPage';
 import { CancellationRefundPolicyPage } from './pages/CancellationRefundPolicyPage';
 import { DeleteAccountPage } from './pages/DeleteAccountPage';
 import { HomePage } from './pages/HomePage';
@@ -127,11 +127,11 @@ function AppShell() {
             element={<CancellationRefundPolicyPage />}
           />
           <Route path="/delete-account" element={<DeleteAccountPage />} />
-          {/* <Route path="/blogs" element={<BlogsPage />} />
+          <Route path="/blogs" element={<BlogsPage />} />
           <Route
             path="/blog/:slug"
             element={<ArticlePage onScrollTo={handleScrollTo} />}
-          /> */}
+          />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </main>

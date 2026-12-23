@@ -14,14 +14,14 @@ export const HEADER_NAV_LINKS: NavLinkItem[] = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Support', to: '/support' },
-  // { label: 'Blogs', to: '/blogs' },
+  { label: 'Blogs', to: '/blogs' },
 ];
 
 export const FOOTER_QUICK_LINKS: FooterLinkItem[] = [
   { label: 'Home', to: '/' },
   { label: 'About Us', to: '/about' },
   { label: 'Payments', to: '/', scrollTarget: 'how' },
-  // { label: 'Blogs', to: '/blogs' },
+  { label: 'Blogs', to: '/blogs' },
   { label: 'Support', to: '/support' },
   { label: 'FAQs', to: '/support' },
 ];
