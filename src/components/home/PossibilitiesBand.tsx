@@ -5,7 +5,7 @@ interface PossibilitiesBandProps {
   onScrollTo: (targetId: string) => void;
 }
 
-export function PossibilitiesBand({ onScrollTo }: PossibilitiesBandProps) {
+export function PossibilitiesBand({ onScrollTo: _onScrollTo }: PossibilitiesBandProps) {
   return (
     <section className="pb-[80px] md:pb-[110px] pt-0">
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6">
@@ -21,17 +21,6 @@ export function PossibilitiesBand({ onScrollTo }: PossibilitiesBandProps) {
               <em className="not-italic text-[#FFC38A]">More Possibilities</em>{' '}
               with Orange Pe.
             </h2>
-            <a
-              href="#download"
-              onClick={(e) => {
-                e.preventDefault();
-                onScrollTo('download');
-              }}
-              className="inline-flex items-center gap-2.5 font-bold text-[15px] px-6 py-3.5 rounded-[14px] bg-white text-purple transition-transform duration-200 hover:-translate-y-0.5"
-            >
-              Get the App
-              <Icon name="arrow" className="w-5 h-5 stroke-[1.8]" />
-            </a>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 relative z-[1]">
