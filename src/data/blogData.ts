@@ -217,7 +217,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          { bold: 'Website:', text: 'https://www.orangepe.in/' },
+          // { bold: 'Website:', text: 'https://www.orangepe.in/' },
           // {
           //   bold: 'Google Play Store:',
           //   text: 'https://play.google.com/store/apps/details?id=com.xopayindia',
@@ -550,7 +550,7 @@ export const BLOG_POSTS: BlogPost[] = [
       {
         type: 'ul',
         items: [
-          { bold: 'Website:', text: 'https://www.orangepe.in/' },
+          // { bold: 'Website:', text: 'https://www.orangepe.in/' },
           // {
           //   bold: 'Google Play Store:',
           //   text: 'https://play.google.com/store/apps/details?id=com.xopayindia',

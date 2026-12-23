@@ -18,7 +18,7 @@ export function PossibilitiesBand({ onScrollTo: _onScrollTo }: PossibilitiesBand
           <div className="flex justify-between items-end gap-[30px] mb-11 relative z-[1] flex-wrap">
             <h2 className="text-[clamp(28px,3.4vw,42px)] font-bold max-w-[560px]">
               Smart Payments.{' '}
-              <em className="not-italic text-[#FFC38A]">More Possibilities</em>{' '}
+              <em className="not-italic text-orange">More Possibilities</em>{' '}
               with Orange Pe.
             </h2>
           </div>

@@ -55,12 +55,7 @@ export function AboutPage({ onScrollTo }: AboutPageProps) {
                   }`}
               >
                 <div
-                  className={`w-12 h-12 rounded-[14px] flex items-center justify-center text-white shrink-0 ${idx === 1
-                    ? 'bg-orange'
-                    : idx === 2
-                      ? 'bg-ink'
-                      : 'bg-purple'
-                    }`}
+                  className="w-12 h-12 rounded-[14px] flex items-center justify-center text-white shrink-0 bg-orange"
                 >
                   <Icon name={card.icon} className="w-6 h-6 stroke-[1.8]" />
                 </div>

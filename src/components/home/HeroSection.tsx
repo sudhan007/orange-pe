@@ -30,8 +30,9 @@ export function HeroSection() {
 
       <div className="max-w-[1200px] mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-[1.1fr_0.9fr] gap-10 items-center relative z-[2]">
         <div>
-          <span className="inline-flex items-center gap-2 py-[7px] px-[14px] rounded-full bg-white/75 border border-purple/[0.18] text-[13.5px] font-semibold text-ink-2 shadow-[0_8px_20px_-12px_rgba(255,69,0,0.35)]">
-            Pay Smart. Stay Secure
+          <span className="inline-flex items-center py-[7px] px-[14px] rounded-full bg-white/75 border border-purple/[0.18] text-[13.5px] font-semibold text-ink-2 shadow-[0_8px_20px_-12px_rgba(255,69,0,0.35)]">
+            Pay Smart. Stay Secure.
+            <span className="text-[#FF4500] ml-1">Earn More</span>
           </span>
 
           <h1 className="font-head text-[clamp(36px,5.2vw,64px)] font-bold my-[22px] mb-5">

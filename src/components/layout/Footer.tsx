@@ -38,10 +38,10 @@ export function Footer({ onScrollTo }: FooterProps) {
             >
               <BrandLogo variant="light" />
             </Link>
-            <div className="text-white font-head font-semibold text-[17px] mt-5">
+            {/* <div className="text-white font-head font-semibold text-[17px] mt-5">
               Pay Smart. Stay Secure.{' '}
               <span className="text-orange">Earn More.</span>
-            </div>
+            </div> */}
             <p className="text-[14.5px] mt-5 mb-[22px] max-w-[340px]">
               Orange Pe helps eligible users manage education fee and rent payments
               through supported credit card payment options, with access to

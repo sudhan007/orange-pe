@@ -150,7 +150,7 @@ export function ArticlePage({ onScrollTo }: ArticlePageProps) {
               Pay Smart. Stay Secure. Earn More.
             </p>
           </div>
-          <a
+          {/* <a
             href="#download"
             onClick={(e) => {
               e.preventDefault();
@@ -160,7 +160,7 @@ export function ArticlePage({ onScrollTo }: ArticlePageProps) {
           >
             Get the App
             <Icon name="arrow" className="w-5 h-5 stroke-[1.8]" />
-          </a>
+          </a> */}
         </div>
       </article>
     </div>

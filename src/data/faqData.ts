@@ -22,10 +22,10 @@ export const FAQ_DATA: Record<FaqCategory, FaqEntry[]> = {
     {
       question: 'How do I get started with Orange Pe?',
       answer:
-        'Download Orange Pe from the official App Store/Play Store and register using your mobile number. Complete your KYC verification securely using your Aadhaar and PAN details, followed by video verification. For a step-by-step guide, watch our ',
-      linkText: 'KYC Process Video',
-      linkHref: 'https://youtube.com/shorts/vIycLi9gGbE?feature=share',
-      answerAfterLink: '.',
+        'Download Orange Pe from the official App Store/Play Store and register using your mobile number. Complete your KYC verification securely using your Aadhaar and PAN details, followed by video verification.',
+      // linkText: 'KYC Process Video',
+      // linkHref: 'https://youtube.com/shorts/vIycLi9gGbE?feature=share',
+      // answerAfterLink: '.',
     },
     {
       question: 'Why does Orange Pe ask for KYC or identity details?',

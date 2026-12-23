@@ -24,17 +24,17 @@ export function PhoneMockup() {
       </div>
 
       <div
-        className="absolute z-[3] bg-white/[0.96] text-ink rounded-[16px] px-[11px] py-[9px] sm:px-[14px] sm:py-[12px] flex items-center gap-2.5 shadow-[0_20px_40px_-14px_rgba(70,30,190,0.35)] animate-bob bottom-[150px] -right-1.5 sm:-right-3.5"
+        className="absolute z-[3] bg-white/[0.96] text-ink rounded-[14px] px-2.5 py-2 sm:px-3 sm:py-2.5 flex items-center gap-2 shadow-[0_20px_40px_-14px_rgba(70,30,190,0.35)] animate-bob bottom-[150px] right-2 sm:right-1"
         style={{ animationDelay: '-2.5s' }}
       >
-        <div className="w-9 h-9 rounded-[11px] flex items-center justify-center text-white bg-orange shrink-0">
-          <Icon name="gift" className="w-[18px] h-[18px] stroke-[1.8]" />
+        <div className="w-8 h-8 rounded-[10px] flex items-center justify-center text-white bg-orange shrink-0">
+          <Icon name="gift" className="w-4 h-4 stroke-[1.8]" />
         </div>
         <div>
-          <b className="text-[13.5px] block leading-[1.2] font-head">
+          <b className="text-[12.5px] block leading-[1.2] font-head">
             Cashback earned
           </b>
-          <small className="text-[11.5px] text-muted block">
+          <small className="text-[10.5px] text-muted block">
             On eligible payment
           </small>
         </div>
