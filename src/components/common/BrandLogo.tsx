@@ -18,7 +18,7 @@ export function BrandLogo({ variant = 'dark', className = '' }: BrandLogoProps) 
         className={`font-body font-semibold text-[22px] sm:text-[26px] tracking-[-0.015em] leading-none whitespace-nowrap -ml-3 sm:-ml-4 mt-2 sm:mt-2.5 ${variant === 'light' ? 'text-white' : 'text-ink'
           }`}
       >
-        <span className="text-[#FF4500]">Orange</span>Pe
+        <span className="text-[#FF4500]">Orange</span>{' '}Pe
       </span>
     </span>
   );
